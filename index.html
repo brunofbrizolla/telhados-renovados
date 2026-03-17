@@ -1,0 +1,729 @@
+<!DOCTYPE html><html lang="en"><head>
+    <script src="assets/js/color-modes.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="../www.googletagmanager.com/gtag/js/id%3DG-2K0Z2M4LYK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-2K0Z2M4LYK');
+    </script>
+
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Telha Verde">
+    <meta name="generator" content="Telha Verde 0.118.2">
+    <title>Telha Verde Remodelações</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+
+    
+
+    <link rel="stylesheet" href="../cdn.jsdelivr.net/npm/%40docsearch/css%403">
+
+<link href="assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+
+      .b-example-divider {
+        width: 100%;
+        height: 3rem;
+        background-color: rgba(0, 0, 0, .1);
+        border: solid rgba(0, 0, 0, .15);
+        border-width: 1px 0;
+        box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+      }
+
+      .b-example-vr {
+        flex-shrink: 0;
+        width: 1.5rem;
+        height: 100vh;
+      }
+
+      .bi {
+        vertical-align: -.125em;
+        fill: currentColor;
+      }
+
+      .nav-scroller {
+        position: relative;
+        z-index: 2;
+        height: 2.75rem;
+        overflow-y: hidden;
+      }
+
+      .nav-scroller .nav {
+        display: flex;
+        flex-wrap: nowrap;
+        padding-bottom: 1rem;
+        margin-top: -1px;
+        overflow-x: auto;
+        text-align: center;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .btn-bd-primary {
+        --bd-violet-bg: #712cf9;
+        --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+        --bs-btn-font-weight: 600;
+        --bs-btn-color: var(--bs-white);
+        --bs-btn-bg: var(--bd-violet-bg);
+        --bs-btn-border-color: var(--bd-violet-bg);
+        --bs-btn-hover-color: var(--bs-white);
+        --bs-btn-hover-bg: #6528e0;
+        --bs-btn-hover-border-color: #6528e0;
+        --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+        --bs-btn-active-color: var(--bs-btn-hover-color);
+        --bs-btn-active-bg: #5a23c8;
+        --bs-btn-active-border-color: #5a23c8;
+      }
+
+      .bd-mode-toggle {
+        z-index: 1500;
+      }
+
+      .bd-mode-toggle .dropdown-menu .active .bi {
+        display: block !important;
+      }
+    </style>
+
+    
+    <!-- Custom styles for this template -->
+    <link href="carousel.css" rel="stylesheet">
+  </head>
+  <body>
+
+    
+    <header data-bs-theme="light">
+
+      <nav class="navbar navbar-expand-lg fixed-top top-nav navbar-dark bg-dark">
+        <div class="container-fluid">
+          <img class="ml-5" style="max-width: 350px;" src="img/telha_vede_logo_sm.png">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.php/index.html">HOME</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SERVIÇOS
+                </a>
+                <ul class="dropdown-menu"> 
+                  <li><a class="dropdown-item" href="pladur-pintura.html">Pladur e Pintura de Interiores</a></li>
+                  <li><a class="dropdown-item" href="instalacao-telhados-coberturas.html">Instalação de Telhados e Coberturas</a></li>
+                  <li><a class="dropdown-item" href="reparacao-telhados.html">Reparação de telhados</a></li>
+                  <li><a class="dropdown-item" href="limpeza-telhados.html">Limpeza de Telhados</a></li>
+                  <li><a class="dropdown-item" href="manutencao-telhados.html">Manutenção de Telhados e Coberturas</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contactos.html">CONTACTOS</a>
+              </li>
+            </ul>
+            <a href="tel:933485241" class="btn btn-primary btn-lg active btn-danger" role="button" aria-pressed="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"></path>
+            </svg> 933 485 241</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container marketing">
+        <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <svg class="bd-placeholder-img" width="100%" height="100%" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" href="img/porto.jpg" filter="brightness(50%)">
+              </image></svg>
+              <div class="container">
+                <div class="carousel-caption text-start">
+                  <h1>Especialistas em Telhados no Porto</h1>
+                  <p class="opacity-75">Reparação de Telhados</p>
+                  <a class="btn btn-lg btn-primary" href="#contactForm">Peça já o seu orçamento</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" href="img/pexels-photo-5273346-1920w.webp" filter="brightness(50%)">
+              </image></svg>
+              <div class="container">
+                <div class="carousel-caption">
+                  <h1>Instalação e reparação</h1>
+                  <p>Empresa de reparação de telhados com os melhores preços do Porto</p>
+                  <a class="btn btn-lg btn-primary" href="#contactForm">Orçamentos gratuitos</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" href="img/casaf.webp" filter="brightness(50%)">
+              </image></svg>
+              <div class="container">
+                <div class="carousel-caption text-end">
+                  <h1>Conte com os melhores especialistas</h1>
+                  <p>25 anos de experiencia</p>
+                  <a class="btn btn-lg btn-primary" href="#contactForm">Contacte-nos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Marketing messaging and featurettes
+      ================================================== -->
+      <!-- Wrap the rest of the page in another container to center all the content. -->
+
+      <div class="container marketing">
+
+        <!-- Three columns of text below the carousel -->
+        <div class="row featurette">
+          <div class="col-md-5 col-sm-12">
+            <div class="shadow p-3 mb-5 bg-white rounded">
+              <form hx-post="orcamento.php" hx-target="#response" hx-on::after-request="this.reset()" id="contactForm">
+                <div class="mb-4">
+                  <br><h2 class="text-md-center">Peça já um orçamento gratuito!</h2>
+                </div><br>
+                <div class="form-group">
+                  <input type="hidden" readonly="" name="formpagina" value="index.php">
+                </div>
+                <div class="mb-4">
+                  <label for="nome" class="form-label">Nome:</label>
+                  <input type="text" class="form-control" name="nome" required="">
+                </div>
+                <div class="mb-4">
+                  <label for="tipoCliente" class="form-label">Tipo Cliente</label>
+                  <select class="form-select" name="tipoCliente" required="">
+                    <option selected="" disabled="" value="">Escolha uma opção</option>
+                    <option value="Particular">Particular</option>
+                    <option value="Condominio">Condomínio</option>
+                    <option value="Empresa">Empresa</option>
+                  </select>
+                </div>
+                <div class="mb-4">
+                  <label for="tipoProblema" class="form-label">Problema</label>
+                  <select class="form-select" name="tipoProblema" required="">
+                    <option selected="" disabled="" value="">Escolha uma opção</option>
+                    <option value="Substituicao de Telhado">Substituicao de Telhado</option>
+                    <option value="Limpeza / Impermeabilização">Limpeza / Impermeabilização</option>
+                    <option value="Isolamento Térmico (Roofmate)">Isolamento Térmico (Roofmate)</option>
+                    <option value="Infiltração no Telhado">Infiltração no Telhado</option>
+                    <option value="PLADUR e/ou Pintura Interior">PLADUR e/ou Pintura Interior</option>
+                  </select>
+                </div>
+                <div class="row featurette">
+                  <div class="col">
+                    <label for="localidade" class="form-label">Localidade:</label>
+                    <input type="text" class="form-control" name="localidade" required="">
+                  </div>
+                  <div class="col">
+                    <label for="telemovel" class="form-label">Telemóvel:</label>
+                    <input type="text" class="form-control" name="telemovel" required="">
+                  </div>
+                </div>
+                <div class="mb-4">
+                  <label for="detalhes" class="form-label">Detalhes adicionais:</label>
+                  <input type="text" class="form-control" name="detalhes">
+                </div>
+                <div class="d-flex justify-content-center">
+                  <button type="submit" class="btn btn-danger mt-3">Pedir Orçamento</button>
+                </div>
+              </form>
+              <div id="response"></div>
+            </div>
+          </div>
+          <div class="col-md-7 col-sm-12">
+            <div class="row">
+              <div class="col-lg-4 col-sm-12">
+                <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/sala-pladur.jpeg" width="800px">
+                </image></svg>
+                <h2 class="fw-normal">Pladur e Pintura de Interiores</h2>
+                <p>Os Melhores Técnicos em Pladur e Pintura de Interiores</p>
+                <p><a class="btn btn-secondary" href="pladur-pintura.html">Ver detalhes »</a></p>
+              </div><!-- /.col-lg-4 -->
+              <div class="col-lg-4 col-sm-12">
+                <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/telhado-novo.jpeg" width="200px">
+                </image></svg>
+                <h2 class="fw-normal">Instalação de Telhados e Coberturas</h2>
+                <p>APeritos e Especialistas em instalação de telhados</p>
+                <p><a class="btn btn-secondary" href="instalacao-telhados-coberturas.html">Ver detalhes »</a></p>
+              </div><!-- /.col-lg-4 -->
+              <div class="col-lg-4 col-sm-12">
+                <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/substituicao_telhas.jpeg" width="200px">
+                </image></svg>
+                <h2 class="fw-normal">Reparação de telhados</h2>
+                <p>Peritos e Especialistas em reparação de telhados</p>
+                <p><a class="btn btn-secondary" href="reparacao-telhados.html">Ver detalhes »</a></p>
+              </div><!-- /.col-lg-4 -->
+            </div>
+            <div class="row">
+              <div class="col-lg-4 col-sm-12">
+                <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/limpeza-de-telhados.jpeg" width="170px">
+                </image></svg>
+                <h2 class="fw-normal">Limpeza de Telhados</h2>
+                <p>Prevenir é melhor que remediar, no que diz respeito à lavagem de telhados</p>
+                <p><a class="btn btn-secondary" href="limpeza-telhados.html">Ver detalhes »</a></p>
+              </div><!-- /.col-lg-4 -->
+              <div class="col-lg-4 col-sm-12">
+                <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/colocarTelhas.webp" width="250px">
+                </image></svg>
+                <h2 class="fw-normal">Manutenção de Telhados e Coberturas</h2>
+                <p>Peritos e Especialistas em manutenção</p>
+                <p><a class="btn btn-secondary" href="manutencao-telhados.html">Ver detalhes »</a></p>
+              </div><!-- /.col-lg-4 -->
+            </div>
+          </div>
+        </div><!-- /.row -->
+
+        <hr class="featurette-divider">
+      </div><!-- /.container -->  
+
+      <div class="p-4 mb-2 bg-dark text-white" style="max-height: 500px">
+        <div class="container text-md-center">
+          <div class="row">
+            <div class="col-lg-3 col-sm-12">
+              <h1><span style="color: red;">+</span>2700</h1>Projetos Concluídos
+            </div>
+            <div class="col-lg-3 col-sm-12">
+              <h1><span style="color: red;">+</span>1000</h1>Urgencias Resolvidas
+            </div>
+            <div class="col-lg-3 col-sm-12">
+              <h1>1</h1>Único Proposito
+            </div>
+            <div class="col-lg-3 col-sm-12">
+              <h1>100<span style="color: red;">%</span></h1>Satisfação do Cliente
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="container marketing">
+
+        <!-- START THE FEATURETTES -->
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7 col-sm-12">
+            <h2 class="featurette-heading fw-normal lh-1">Empresa de Reparação de Telhados Porto</h2> <span class="text-body-secondary">Profissionais &amp; Competentes</span>
+            <p class="lead lh-lg"><br>Na <span class="text-danger"><b>Telha Verde Remodelações</b></span>, somos os peritos e especialistas na instalação e reparação de telhados, com um total de mais de 50 anos de experiência, para além disso, <b>nosso preço é imbatível</b>.
+              <br><br>Os nossos preços são os mais competitivos comparados a qualquer empresa de reparação de telhados de todo o Norte de Portugal. <br>Fazemos principalmente 3 grandes serviços:
+              </p><ul class="lead lh-lg">
+                <ul>
+                    <li>Instalação de telhados;</li>
+                    <li>Reparações de telhados;</li>
+                    <li>Manutenção de telhados.</li>
+                </ul>
+              </ul>
+            <p></p>
+            <p class="lead lh-lg">
+              O segredo está no facto de termos um processo simples e programado. <br>Assim que reparar em algum tipo de infiltração, seja, humidade nas paredes e nos cantos do teto (<a href="#"><span class="text-decoration-underline"><b>Reparação de Pladur e Pintura de Interiores</b></span></a>), pingar de água ou algum tipo de indicação de falha no isolamento, deve contactar de imediato uma empresa de reparação de telhados para minimizarmos os danos no seu teto, telhado e integridade e estrutura da habitação.
+              
+              <br>A <b>Telha Verde Remodelações</b>, dispõem de várias <b>equipas multidisciplinares de engenheiros e trabalhadores</b> com anos de experiência e olho para o trabalho.
+              
+              <br>A nossa principal zona de atuação é a <a href="#"><span class="text-decoration-underline"><b>reparação de telhados no Porto</b></span></a>,  sendo que efetuamos trabalhos em todos o <span class="text-decoration-underline">distrito do Porto</span>  (principalmente, reparação de telhados Gaia, Maia, Matosinhos, Gondomar, Valongo, Trofa, Vila do Conde Paredes) entre outros.
+              
+              <b>Solicite um orçamento</b>, no topo da página, <b>sem compromisso</b> e veja as condições.</p>
+          </div>
+          <div class="col-md-5 col-sm-12">
+            <br><br><br>
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" src="img/Baixa-do-Porto.webp">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7 col-sm-12 order-md-2">
+            <h2 class="featurette-heading fw-normal lh-1">Instalação de Telhados e Reparação de Telhados Porto</h2> <span class="text-body-secondary">O nosso processo &amp; método</span>
+            <br><br><p class="lead lh-lg"><b>O meu telhado pode ficar assim?!</b>
+
+              <br>É certo que sim. Pelas agressões climáticas a que ao longo dos anos estão sujeitos, as telhas começam a apodrecer, sair do sitio, e finalmente por criar infiltrações.
+              
+              <br>Por isso, é necessário proceder à substituição de telhas com alguma frequência sejam elas telha ceramica, telha lusa, telha marselha, telha sandwich ou telha portuguesa (existem também outros materiais como barro, chapas térmicas, vidro, plásticas, de concreto, e de fibrocimento).
+              
+              <br><a href="#"><span class="text-decoration-underline"><b>Veja também como podemos fazer a instalação do seu novo telhado.</b></span></a>
+              
+              <br>Aqui na <b>Telha Verde Remodelações</b>, ao realizarmos uma reparação de telhados, iremos analisar todos estes pormenores:</p>
+              
+              <p class="lead lh-lg">Começamos por limpar todo o local danificado, por forma a conseguirmos analisar melhor a <b>causa da infiltração</b> (isto incluí a limpeza das caleiras). Depois <b>substituímos</b> todas as <b>telhas danificadas</b> ou que já não estão a realizar o devido isolamento, reforçamos a estrutura e integridade do telhado especialmente as zonas mais afetadas e fragilizadas, procedemos à <b>substituição dos materiais isolantes</b> que se encontrarem deteriorados, e finalmente, aplicamos o devido <b>isolamento térmico e acústico.</b>
+              
+              <br>Se necessário podemos também reparar ou substituir as caleiras.
+              
+              <br>Tudo isto realizado com a devida atenção e competência, tem aqui um telhado para durar muito tempo! No entanto, deve realizar <b>inspeções</b>, <a href="#"><span class="text-decoration-underline"><b></b>lavagens e limpezas de telhados</span></a>,  anuais para se certificar que está tudo bem conservado e para limpar algumas acumulações de lixo.
+              
+              <br>Isto define o nosso trabalho de excelência e torna-nos umas das melhores empresas de reparação de telhados em Portugal, e a melhor emprsa de reparações de telhados Porto.
+              
+              <br><br>Se acha que a integridade do seu telhado foi comprometida e/ou <b>precisa de assistência</b> <span class="text-danger"><b>ligue para o <a href="tel:933485241" class="text-decoration-underline" style="color: red"><b>933 485 241</b></a> para podermos avaliar a sua situação e ajudá-lo antes que os danos se agravem, apoio 24/7.</b></span></p>
+          </div>
+          <div class="col-md-5 col-sm-12 order-md-1"><br><br><br><br>
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="img/substituicao_telhas.jpeg">
+            <br><br><br><br><img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="img/tipos-de-telhado.jpeg">
+            <br><br><br><br><img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="img/atendimento-ao-telefone.webp">
+          </div>
+        </div>
+
+
+        <!-- /END THE FEATURETTES -->
+
+        <hr class="featurette-divider">
+      </div><!-- /.container -->
+
+      <div class="p-4 mb-2 bg-dark text-white" style="max-height: 500px">
+        <div class="container text-md-center">
+          <div class="row">
+            <div class="col-lg-6 col-sm-12">
+              <h2><span style="color: red;">Quer saber mais informações?</span></h2><h1>Entre em contacto connosco</h1>
+            </div>
+            <div class="col-lg-6 col-sm-12">
+              <a href="tel:933485241" class="btn btn-primary btn-lg active" role="button" aria-pressed="true">933 485 241</a><br><b>Ligue já!</b><br>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container marketing">
+        <hr class="featurette-divider">
+        <div class="row featurette">
+          <div class="col-md-7 col-sm-12">
+            <h2 class="featurette-heading fw-normal lh-1">Telhado Sanduíche ou Telha cerâmica. <br>Qual é Melhor?
+              </h2> <span class="text-body-secondary">Cobertura metálica vs telhado cerâmico</span>
+            <p class="lead lh-lg"><br><b>A telha de cerâmica é das soluções mais antigas e também tradicionalmente Portuguesa. No entanto, as coberturas em telha sanduíche ou chapas perfiladas, têm vindo a ganhar relevância e nalguns casos a substituir os telhados feitos com Telhas Cerâmicas. Clique no botão para saber mais.
+              <br><br><a href="#container_telhados" class="btn btn-outline-danger btn-lg active" role="button" aria-pressed="true">Saiba a diferença</a></b></p>
+          </div>
+          <div class="col-md-5 col-sm-12">
+            <br><br><br><img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" src="img/3-telhados-ceramica.jpeg">
+          </div>
+        </div>
+
+        <div class="row featurette">
+          <div class="col-md-5 col-sm-12 order-md-2">
+            <h2 class="featurette-heading fw-normal lh-1">Mas então.. porque tipo de telhado devo optar?
+              </h2> <span class="text-body-secondary">Telhados Porto telhas</span>
+            <p class="lead lh-lg"><br><b>Existem mais de 11 tipos de telha no mercado. Então, elaboramos um pequeno texto com alguns dos principais tipos, e as suas vantagens e desvantagens. No entanto, é sempre indicado entrar em contacto com um profissional certificado e experiente. Clique no botão para saber mais.
+              <br><br><a href="#container_telhados_tipos" class="btn btn-outline-danger btn-lg active" role="button" aria-pressed="true">Vantagens e Desvantagens</a></b></p>
+          </div>
+          <div class="col-md-6 col-sm-12 order-md-1">
+            <br><br><br><br><img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" src="img/telhado-germanico.jpeg">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+        <h2 class="featurette-heading fw-normal lh-1 ">A Garantia dos Especialistas em Reparação de Telhados Porto</h2> 
+          <span style="color:red">O Nosso Trabalho</span>
+          <p class="lead lh-lg"><br>Somos responsáveis por grande parte das <b>reparações de telhados no Porto</b>, em Gaia, na Maia, e em toda a zona Norte de Portugal.
+
+            Sentimo-nos orgulhosos por dizer que já safamos muitas pessoas de situações dramáticas e extremas, e consideramos <b>a nossa contribuição</b> nas reparações de telhados e <b>instalações de telhados é muito significativa.</b></p>
+            
+            
+          <p class="lead lh-lg">Ao longo do nosso percurso, já encontramos muitas pessoas que tentaram resolver o problema antes de nós chegarmos ou antes da nossa atuação, e a mensagem que queremos passar é a seguinte:</p>
+          
+          
+          <p class="lead lh-lg"><span class="text-danger"><b>Não tente realizar qualquer tipo de instalação ou reparação de telhados sozinho.</b></span> Mesmo pessoas com experiência podem passar por grandes dificuldades quando confrontadas com imprevistos ou obstáculos durante este trabalho, especialmente se está sozinho. A instalação e reparação de telhados no Porto é muito perigosa, e uma queda é muito perigosa e pode ser mesmo fatal.</p>
+          
+          
+          <p class="lead lh-lg"><b>As nossas equipas são certificadas, com anos de experiência, utilizam arnês</b>, e mesmo assim muitas vezes não é possível trabalhar devido às abrutas condições climáticas do Porto e do Norte da região.</p>
+          
+          
+          <p class="lead lh-lg"><span class="text-danger"><b>Não se arrisque.</b></span> O melhor que pode fazer é <b>ligar a um especialista</b> assim que reparar em algum <b>tipo de infiltração ou humidade</b>, sendo que a melhor altura mesmo para <b>evitar toda esta situação é</b> realizar uma <a href="manutencao-telhados.html"><span class="text-decoration-underline" style="color: red"><b>manutenção preventiva</b></span></a>, atempada e regular.</p>
+          
+          
+          <p class="lead lh-lg">Gostamos de nos comparar com um médico dentista. Se você cuidar e escovar regularmente dos seus dentes (ou dos seus telhados) terá de ir menos vezes de urgência, com dores, para o especialista, para este lhe resolver uma situação agravada. Apesar de não sermos dentistas, <b>também escovamos os seus telhados</b> e <b>livramo-los de micro-organismos  (como algas e líquenes)</b>, com o nosso serviço de <a href="limpeza-telhados.html"><span class="text-decoration-underline" style="color: red"><b>limpeza e lavagem de telhados</b></span></a>.</p>
+          
+          
+          <p class="lead lh-lg">Em qualquer dos casos, a <b>Telha Verde Remodelações</b> está sempre disponível para si, como empresa eleita para as suas necessidades de reparação de telhados no Porto e arredores. Podemos também fazer lhe um plano para a <a href="instalacao-telhados-coberturas.html"><span class="text-decoration-underline" style="color: red"><b>instalação de um novo telhado</b></span></a> para sua casa ou para algum tipo de complexo industrial como um armazém.</p>
+          
+          
+          <p class="lead lh-lg">Telha Verde Remodelações, a sua solução de reparação de telhados, certificados e com segurança, mantemos o seu telhado bonito e funcional, para você ter o lar que precisa.</p>
+          <br><h1>Preço de Reparação de Telhados</h1><br>
+          <p class="lead lh-lg">Já encontrou o melhor preço de reparação de telhados? Na <b>Telha Verde Remodelações</b> somos especialistas em telhados e proporcionamos a reparação de telhados a preços económicos e imbatíveis, desde telhados de vivendas, moradias, prédios, condomínios, armazéns, empresas, fábricas, entre outros
+
+          </p><p class="lead lh-lg">Desde pequenas intervenções, com troca de telhas danificadas ou reparação de caleiras, até a de maiores dimensões, com a remoção e substituição completa do telhado e vigas</p>
+            
+          <p class="lead lh-lg">Connosco vai encontrar oe melhor preço na reparação de telhados no Porto, em telhados sandwich, em metal, madeira e betão.</p>
+          <br><h1>Quanto Custa Substituir ou Repararar um Telhado?</h1><br>
+          <p class="lead lh-lg">
+            Considerando um serviço completo de substituição de telhas e aplicação de um isolamento no seu telhado, pode contar com um <b>custo médio a rondar os 100€/m2.</b> 
+            
+            Tendo isto em conta, a <b>faixa de preços vai desde os 60€/m2 e os 150€/m2 dependendo</b> do tipo de telha, do tipo de técnica e no prestígio, qualidade do serviço e da empresa, sendo que na <b>Telha Verde Remodelações</b> temos o prestigio, qualidade e somos conhecidos pelos preços mais competitivos.
+            
+            <br>Faça a sua substituição de telhado com confiança, faça-a connosco.</p>
+      
+          <hr class="featurette-divider">
+      
+      </div>
+
+      <div class="container marketing justify-content-center">
+        <div class="row featurette">
+          <div class="col-md-7 col-sm-12">
+            <h2 class="featurette-heading fw-normal lh-1">Como Evitar a Reparação de Telhados? Prevenção!
+              </h2> <span style="color:red">Prevenção e manutenção</span>
+            <p class="lead lh-lg"><br>Problemas com telhados Porto ou coberturas? Nós ajudamo-lo a preveni-los! Diariamente, contactam-nos a reportar problemas com escorrimento de água nos cantos de uma divisão, ou mesmo fugas no teto que fazem pingar água.</p>
+            <p class="lead lh-lg">Podia se ter evitado esta situação com algumas ações preventivas como:</p>
+              <ul class="lead lh-lg">
+                <ul>
+                    <li>Deve solicitar uma inspeção preventiva antes do inverno (época de inicio de chuvas e torrentes). Efetuamos vistorias com o intuito de descobrir potenciais zonas de fuga no seu telhado ou cobertura da sua casa ou estabelecimento.</li>
+                    <li>Começamos por verificar a estrutura integral do telhado Porto. Aqui descobrem se os problemas mais comuns devidos a uma particularidade nas estruturas portuguesas, o facto de serem de madeira. Assim sendo, tem uma grande probabilidade de apodrecer à mais pequena entrada de água, podendo mesmo, com o tempo, fazer desabar o seu teto!</li>
+                    <li>Em seguida passamos para a verificação das telhas (iremos explicar com mais detalhe de seguida as diferenças entre os vários tipo de telhas). Os nossos profissionais fazem a limpeza e conservação das telhas da sua habitação, fazendo com que você evite ter de gastar dinheiro com a compra de novas telhas.</li>
+                    <li>Fazemos a limpeza de caleiras que normalmente acumulam lixos, musgos, folhas e ninhos de animais.</li>
+                    <li>Detectamos eventuais defeitos de origem nos telhados Porto e coberturas (em telhados mal feitos, a água circula mal, ficando estagnada) A correcção atempada destes defeitos permite prevenir infiltrações.</li>
+                    <li>Verificamos o nível de desgaste de todos os elementos de um telhado Porto ou cobertura para que se possam antecipar e prevenir problemas.</li>
+                    <li>Confie em técnicos especializados para verificar o telhado Porto ou cobertura da sua habitação, temos equipamento que nos permite realizar trabalhos em altura com segurança.</li>
+                </ul>
+              </ul>
+              <p class="lead lh-lg">Evite problemas no telhado Porto ou cobertura com uma inspeção anual de todos os elementos que os constituem, telhas, caleiras e estrutura.
+                <br>Contacte-nos através do <a href="tel:933485241"><span class="text-decoration-underline"><b>933 485 241</b></span></a> ou através do nosso questionário no inicio da página.</p>
+                <p class="lead lh-lg">Fazemos também a remoção de coberturas ou telhados de amianto (fibrocimento) que são considerados prejudiciais à saúde. Ao substituir estas telhas por telhas mais atuais como telhados em aço leve ou telhados galvanizados, telhados sandwich, feitos de chapa sandwich ou chapas sandwich ou com telhas cerâmicas.</p>
+          </div>
+          <div class="col-md-5 col-sm-12">
+            <br><br><br><img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" src="img/britCasa.webp">
+          </div>
+        </div>
+      </div>
+      <hr class="featurette-divider">
+        <div class="container marketing" style="text-align: center;">
+          <h2 class="featurette-heading fw-normal lh-1 ">Reparação de Telhados Porto</h2> 
+          <span style="color: red"><b>Perigos no Trabalho</b></span>
+          <p class="lead lh-lg"><br>Se você notar quaisquer sinais de danos causados pela água, como por exemplo danos nas paredes, tetos, pisos ou móveis molhados, entre em contato com um profissional imediatamente. 
+          <b>Um profissional poderá avaliar a extensão do dano</b> e determinar se requer atenção imediata ou pode esperar até que o tempo melhore.</p>
+            
+          <p class="lead lh-lg">Danos causados ​​pela água podem ocorrer de muitas fontes diferentes, incluindo chuva forte, problemas de canalização, fugas ou vazamentos e inundações. Quando a água entra em sua casa, 
+            pode causar sérios danos estruturais se não for tratada. Além de causar o crescimento de fungos, os danos causados pela <b>água podem causar apodrecimento de estruturas, bolor e outros riscos à saúde</b>. 
+            Para evitar mais danos, entre em contato com um profissional de <a href="reparacao-telhados.html"><span class="text-decoration-underline" style="color: red"><b>reparação de telhados</b></span></a> imediatamente.</p>
+          
+          <p class="lead lh-lg">Danos causados ​​pela água podem resultar de várias formas, incluindo de problemas de canalização, janelas partidas e canos arrebentados. 
+            Quando a água entra em sua casa, pode causar sérios danos aos seus pertences e propriedades. 
+            <b>Se notar sinais de humidade</b> na carpete ou sinais como papel de parede molhado, feche imediatamente as torneiras e entre em contato com um profissional. 
+            Não tente resolver o problema sozinho. Um canalizador poderá identificar a origem da água e fornecer as melhores soluções para reparar os danos. 
+            Além de reparar fugas, um canalizador pode instalar novos acessórios, substituir tubulações danificadas e realizar outros reparos.</p>
+          
+          
+          <p class="lead lh-lg"><b>A reparação de telhados é um trabalho que levamos com a maior das seriedades e responsabilidades. Sabemos que este é um trabalho que traz consigo muitos riscos, 
+            mas que tem de ser realizado, muitas vezes de urgência, para evitar inundações que podem destruir os seus tetos e comprometer a integridade estrutural da sua casa e salvar o lar dos nossos clientes destes riscos.</b></p>
+          <p class="lead lh-lg">Se reparar que a sua casa está a acumular muita humidade ou água, como carpetes, paredes, tetos ou pisos molhados, desligue imediatamente a válvula principal da torneira da casa e chame um 
+            profissional. <b>Você nunca deve tentar consertar uma fuga por conta própria</b>, porque para isto é necessário compreender o funcionamento e as diversas estruturas da sua casa, 
+            e se desempenhado de forma incorreta <b>pode resultar em danos irreversíveis ou pode constituir uma ameaça à sua segurança e saúde</b>. Um profissional poderá determinar se há algum problema nos seus canos, 
+            acessórios ou aparelhos. Uma vez identificada a origem da água, eles poderão fornecer <b> melhor solução</b> para reparar os danos. </p>
+          
+          <p class="lead lh-lg">Danos causados ​​pela água podem causar sérios problemas, <b>especialmente</b> se acontecerem <b>durante os meses de inverno</b>. Se notar infiltrações na sua casa, você deve contatar imediatamente um carpinteiro. 
+            Um carpinteiro saberá lhe dizer o que precisa ser feito para evitar mais fugas. Entre em contacto connosco para lhe podermos consultar na melhor opção e método de abordagem para o seu problema. 
+          Se não for uma questão de reparação telhado, podemos sempre referenciá-lo para os melhores profissionais de outras áreas na zona do Porto, como por exemplo carpinteiros ou canalizadores. Antes demais, <b>contacte-nos para podermos avaliar a situação e perceber o que podemos fazer pelo seu isolamento, 
+          telhado e casa.</b></p>
+          <p class="lead lh-lg"><b>
+            Somos especialistas em telhados e zelamos pelo conforto e bem-estar de todos os nossos clientes. Não deixe o seu telhado sozinho ao relento, cuide da sua  cobertura, para em troca ela também cuidar da sua casa e da sua família. 
+            Chame a Telhados Almeida para lhe realizar uma avaliação detalhada e lhe conferir os dados e características do seu telhado e da sua saúde. Cada caso é um caso e cada telhado requer cuidados diferentes. Confie nos especialistas em telhados do Norte. Ligue hoje e não deixe para amanhã, 
+            que amanhã pode ser tarde para a reparação de telhados.</b></p>
+
+        <hr class="featurette-divider">
+        </div>
+      
+          <!-- Three columns of text below the carousel -->
+          <div class="row">
+            <div class="col col-lg-3 col-sm-12 d-flex justify-content-center">
+              <svg class="bd-placeholder-img" width="400" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image href="img/rop3-1.webp" width="400px">
+              </image></svg>
+            </div><!-- /.col -->
+            <div class="col col-lg-3 col-sm-12 d-flex justify-content-center">
+              <svg class="bd-placeholder-img" width="400" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image href="img/rop3-2.webp" width="550px">
+              </image></svg>
+            </div><!-- /.col -->
+            <div class="col col-lg-3 col-sm-12 d-flex justify-content-center">
+              <svg class="bd-placeholder-img" width="400" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image href="img/rop3-3.webp" width="400px">
+              </image></svg>
+            </div><!-- /.col -->
+            <div class="col col-lg-3 col-sm-12 d-flex justify-content-center">
+              <svg class="bd-placeholder-img" width="400" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                <image href="img/rop3-4.webp" width="450px">
+              </image></svg>
+            </div><!-- /.col -->
+          </div><!-- /.row -->
+
+          <div id="container_telhados" class="container marketing justify-content-center">
+            <hr class="featurette-divider">
+            <div class="row featurette">
+              <div class="col-md-7 col-sm-12">
+                <h2 class="featurette-heading fw-normal lh-1">Telhado Sanduiche ou <br>telha cerâmica ?</h2> <span style="color:red"><b>Prevenção e manutenção</b></span>
+                <hr class="mt-5 mb-5" style="width:300px; border-width:5px;">
+                <p class="lead lh-lg"></p><h3>Cobertura Metálica VS Telhado Cerâmico</h3><p></p>
+                <p class="lead lh-lg">As coberturas em telha sanduíche ou chapas perfiladas, têm vindo a ganhar relevância e nalguns casos a substituir os telhados feitos com Telhas Cerâmicas. O importante é escolher o tipo de cobertura que melhor se adequa para a sua casa e seja mais resistente e duradouro, ao melhor preço possível.</p>
+                <p class="lead lh-lg">A telha de cerâmica é das soluções mais antigas e também tradicionalmente Portuguesa. Esta solução é utilizada e reconhecida a sua eficácia desde a antiguidade, os processos de produção têm vindo a ser atualizados e melhorados.</p>
+                <p class="lead lh-lg">As coberturas em metal (tais como telha sanduíche ou chapas perfiladas) são soluções menos tradicionais, mas, no entanto, trazem também muitas vantagens dependendo da obra. Existem diversos tipos de modelos de telhas cerâmicas e de telhas sandwich, 
+                  que possuem algumas características em comum:</p>
+                <ul class="lead lh-lg">
+                  <ul>
+                      <li>isolamento térmico;</li>
+                      <li>isolamento acústico; </li>
+                      <li>resistência ao fogo.</li>
+                  </ul>
+                </ul>
+                <p class="lead lh-lg">Na verdade, o telhado em cerâmica, é uma solução versátil para qualquer habitação. Algumas das vantagens das telhas cerâmicas são o seu efeito estético, as diversas opções de modelos:</p>
+                <ul class="lead lh-lg">
+                  <ul>
+                      <li>Telha ATLAS (telha tipo lusa);</li>
+                      <li>Telha MERIDIAN (telha tipo marselha);</li>
+                      <li>ou, telha MOURISCA (telha tipo canudo).</li>
+                  </ul>
+                </ul>
+                <p class="lead lh-lg">Em relação às chapas sandwich ou telhas sanduíche as vantagens são inúmeras, sendo elas:</p>
+                <ul class="lead lh-lg">
+                  <ul>
+                      <li>São mais fáceis de instalar; são versáteis e conseguem ser incorporadas em qualquer tipo de projeto;</li>
+                      <li>são personalizáveis e são feitas à medida para todo tipo de cobertura;</li>
+                      <li>oferecem um isolamento acústico grande, por isso são indicadas para zonas de grande movimentação e barulho, como avenidas, bares, com muitos carros ou pessoas;</li>
+                      <li>oferecem um isolamento térmico de 90%, o que para a condensação nas casas que causa os gotejamentos de água, isto por sua vez, reduz os custos energéticos da casa;</li>
+                      <li>e por fim, não absorve a água, o que reduz ainda mais a humidade, oferecendo boa impermeabilização.</li>
+                  </ul>
+                </ul>
+                <p class="lead lh-lg">Assim, as chapas sandwich ou telhas sanduíche preços são mais elevados, uma vez que, trazem uma versatilidade e uma qualidade bastante melhor. Para além disso, são precisos profissionais altamente qualificados e que tenham conhecimento técnico especializado. 
+                  Dessa parte tratamos nós!</p>
+                <p class="lead lh-lg">As telhas cerâmicas proporcionam conforto térmico e acústico e são resistentes. <br>A telha cerâmica é uma solução com elevada durabilidade e requer baixa manutenção. <br>Têm uma excelente resistência ao fogo e controla a humidade da habitação: 
+                  A telha cerâmica é porosa, o que facilita que as humidades internas se dissipem.</p>
+                <p class="lead lh-lg">Pode ser aplicada em qualquer cobertura inclinada, desde telhados com moderada inclinação a telhados mais inclinados.</p>
+                <p class="lead lh-lg">Para além de todas estas vantagens, a telha cerâmica em relação à telhas sanduíche é mais ecológica! A telha cerâmica é feita a partir de um material natural que é a argila. 
+                </p>
+              
+              
+              </div>
+              <div class="col-md-5 col-sm-12">
+                <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" style="margin-top: 200px;" width="800" height="1400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+                  <image href="img/colocarTelhas1.jpg">
+                </image></svg>
+              </div><!-- /.col -->
+            </div>
+          </div>
+
+        <div id="container_telhados_tipos" class="container marketing">
+
+        <hr class="featurette-divider">
+          <h2 class="featurette-heading fw-normal lh-1 ">Especializados em qualquer tipo de Reparação de <br><span style="color: red"><b>Telhados e Coberturas</b></span></h2>
+
+          <hr class="mt-5 mb-5" style="width:400px; border-width:5px;">
+          <p class="lead lh-lg"></p><h3>TELHA CERÂMICA (BARRO)</h3><p></p><br>
+            
+          <p class="lead lh-lg">As telhas em cerâmica são as mais frequentemente utilizadas no nosso país . É um das mais antigas soluções na fabricação de telhas. Apesar da sua tradição, as telhas em cerâmica podem ser encontradas em diversos modelos, que se adaptam perfeitamente aos diferentes estilos arquitetónicos. Por exemplo, aqui nos Telhados Almeida trabalhamos com os seguintes modelos de telha de cerâmica: </p>
+          
+            <ul class="lead lh-lg text-danger">
+              <ul>
+                  <li><b>Telha Mourisca</b></li>
+                  <li><b>Telha Globo</b></li>
+                  <li><b>Telha Seculum</b></li>
+                  <li><b>Telha Atlas</b></li>
+                  <li><b>Telha Tropic</b></li>
+                  <li><b>Telha Meridian</b></li>
+                  <li><b>Telha Meridian Flex</b></li>
+              </ul>
+            </ul>
+          <p class="lead lh-lg">As telhas em cerâmica proporcionam uma excelente barreira térmica (isolamento térmico) fazendo com que o edifício fique com o ambiente interno mais fresco que o meio externo. 
+            <br>Comparativamente a outras soluções, as telhas em cerâmica podem ser um pouco mais pesadas, exigindo uma estrutura de apoio mais robusta. </p>
+          <br><p class="lead lh-lg"></p><h3>TELHA TIPO SANDUÍCHE (telha sandwich)
+          </h3><p></p><br>
+          <p class="lead lh-lg">Esta chapa a imitar telha, é uma solução que tem vindo a ganhar maior relevância nas construções, sendo que a sua aplicação mais comum é nos edifícios industriais, mas pode e também é, usada em algumas habitações.
+            <br>A telha Sanduíche é uma telha metálica, com uma diferença relevante face a estas últimas: são compostas por uma camada de isolamento térmico (poliuretano ou poliestireno) entre duas chapas metálicas.
+            <br>Esta solução tem vindo a ganhar preferência face às tradicionais telhas em metálicas devido à suas características de isolamento térmico e acústico.</p>
+            <br><p class="lead lh-lg"></p><h3>TELHAS METÁLICAS </h3><p></p><br>
+          <p class="lead lh-lg">As telhas metálicas são desde há muito a solução eleita para construções industriais, devido à sua resistência, durabilidade, leveza e capacidade de vencer grandes vãos. estas telhas são encontradas em "folhas". 
+            Por ser uma solução com pouco isolamento térmico e acústico, este tipo de telhas tem vindo a ser substituídas pelas Telhas Tipo Sanduíche. </p>
+          <br><p class="lead lh-lg"></p><h3>TELHA DE VIDRO</h3><p></p><br>
+          <p class="lead lh-lg">As telhas em vidro proporcionam mais luz natural nos espaços, criando espaços mais luminosos. Geralmente, as telhas em vidro são utilizadas em conjugação com as telhas cerâmicas. </p>
+          <br><p class="lead lh-lg"></p><h3>TELHAS EM POLICARBONATO</h3><p></p><br>
+          <p class="lead lh-lg">As telhas em policarbonato são telhas transparentes. é um tipo de telha utilizada sobretudo para a cobertura de áreas externas ou para criar áreas luminosas, devido à sua característica translúcida. Este tipo de telha é normalmente conjugada com outra solução. </p>
+          <br><p class="lead lh-lg"></p><h3>TELHA EM FIBROCIMENTO</h3><p></p><br>
+          <p class="lead lh-lg">A telha de fibrocimento é popular, devido ao seu baixo custo e relativa facilidade de aplicação.
+            Este material esteve, no passado, associado a polemicas relacionadas com o amianto. Hoje em dia já existem no mercado soluções sem amianto, o que permite optar por este solução sem riscos para a saúde. Contudo, as telhas em fibrocimento são conhecidas pela sua reduzida estética, 
+            sendo uma solução com fraca aceitação para quem pretende um resultado vistoso. </p>
+          <br><p class="lead lh-lg">Somos especialistas em telhados Porto e coberturas: fazemos substituição total ou parcial de telhados Porto; removemos telhados Porto e coberturas de fibrocimento (amianto); efetuamos a construção de estruturas em aço leve e coberturas em painel sandwich; executamos a recuperação, 
+            reconstrução, tratamento, impermeabilização, lavagem, reabilitação e substituição de coberturas; limpeza de algerozes e caleiras; resolução de infiltrações; mudança e colocação de telhas partidas ou em falta; isolamento térmico e acústico; 
+            manutenção preventiva de telhados Porto e coberturas; encaminhamento das águas de chuva (instalação de algerozes e caleiras); construção de sótãos e arrecadações.</p>
+
+        <hr class="featurette-divider">
+        </div>
+
+      <div class="p-4 mb-2 bg-dark text-white" style="max-height: 500px">
+        <div class="container text-md-center">
+          <div class="row">
+            <div class="col-lg-3 col-sm-12">
+              <img src="img/telha_vede_logo_sm.png" width="200">
+            </div>
+            <div class="col-lg-3 col-sm-12 mt-3">
+              <button type="button" class="btn btn-lg text-danger" style="font-size: 30px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-telephone-plus-fill" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511zM12.5 1a.5.5 0 0 1 .5.5V3h1.5a.5.5 0 0 1 0 1H13v1.5a.5.5 0 0 1-1 0V4h-1.5a.5.5 0 0 1 0-1H12V1.5a.5.5 0 0 1 .5-.5z"></path>
+                </svg> <a href="tel:933485241" class="text-white">933 485 241</a>
+              </button>
+            </div>
+            <div class="col-lg-3 col-sm-12">
+              <button type="button" class="btn btn-lg text-danger" style="font-size: 30px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope-at-fill" viewBox="0 0 16 16">
+                <path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2H2Zm-2 9.8V4.698l5.803 3.546L0 11.801Zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.493 4.493 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586l-1.239-.757ZM16 9.671V4.697l-5.803 3.546.338.208A4.482 4.482 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671Z"></path>
+                <path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034v.21Zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791Z"></path>
+                </svg> <a href="mailto:info@telhaverde.pt" class="text-white">info@telhaverde.pt</a>
+              </button>
+            </div>
+            <div class="col-lg-3 col-sm-12">
+              <h1><span style="color: red;">Apoio telefónico</span> 24h/7</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- FOOTER -->
+      <footer class="container">
+
+        <hr class="featurette-divider">
+        <strong><p class="float-end"><a href="#">Voltar ao inicio</a></p>
+        <p>© 2017–2023 Telha Verde Remodelações, Lda. · <a href="#">Privacy</a> · <a href="#">Terms</a></p></strong>
+      </footer>
+    </main>
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../unpkg.com/htmx.org%401.9.9/dist/htmx.min.js"></script>
+
+  
+
+</body></html>
